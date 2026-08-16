@@ -111,7 +111,7 @@ func (c *Cabin) Restore(now time.Time) {
 
 // IsFrozen reports whether the cabin is locked against inspection/maintenance.
 func (c *Cabin) IsFrozen() bool {
-	return c.Status == CabinStatusFrozen
+	return c.Status == CabinStatusFrozen || c.Status == CabinStatusIsolated
 }
 
 // Available reports whether the cabin can participate in a black start.
